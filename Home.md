@@ -32,7 +32,7 @@ The FMFM is a workstream about standardization of Fleetscale Memory Fault Manage
 ### Subproject Meets Biweekly on Tuesday from 7-9 am PST
 
 * [Link to the FMFM Calendar](https://ocp-all.groups.io/g/OCP-HWMgt-FMFM/calendar)
-* [Link to the Meeting](https://opencompute-org.zoom.us/j/84580313479?pwd=dEVCUGF0VTd0YWsxUzJSdjM3enVhZz09)
+* [Link to the Zoom Meeting room](https://opencompute-org.zoom.us/j/84580313479?pwd=dEVCUGF0VTd0YWsxUzJSdjM3enVhZz09)
 * You can also dial by your location:
   * 929 205 6099 US (New York)
   * 301 715 8592 US (Washington DC)
