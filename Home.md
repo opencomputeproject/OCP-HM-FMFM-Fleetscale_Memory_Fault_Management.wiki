@@ -4,7 +4,7 @@
 
 Fleetscale Memory Fault Management is a Worksteam within the Hardware Management Project.
 
-[Hardware Management Project](https://www.opencompute.org/wiki/Hardware_Management)
+[Hardware Management Project](https://github.com/opencomputeproject/OCP-HM-Hardware_Management/wiki)
 
 ## Leadership
 
@@ -32,8 +32,16 @@ The FMFM is a workstream about standardization of Fleetscale Memory Fault Manage
 ### Subproject Meets Biweekly on Tuesday from 7-9 am PST
 
 * [Link to the FMFM Calendar](https://ocp-all.groups.io/g/OCP-HWMgt-FMFM/calendar)
-* [Link to the Meeting](https://global.gotomeeting.com/join/454746381)
-* You can also dial in using your phone : United States: +1 (646) 749-3112 Access Code: 454-746-381
+* [Link to the Meeting](https://opencompute-org.zoom.us/j/84580313479?pwd=dEVCUGF0VTd0YWsxUzJSdjM3enVhZz09)
+* You can also dial by your location:
+  * 929 205 6099 US (New York)
+  * 301 715 8592 US (Washington DC)
+  * 312 626 6799 US (Chicago)
+  * 253 215 8782 US (Tacoma)
+  * 346 248 7799 US (Houston)
+  * 669 900 6833 US (San Jose)
+* Meeting ID: 845 8031 3479
+* [Find your local number](https://opencompute-org.zoom.us/u/kS9v6uos7)
 
 ### Mailing List
 
