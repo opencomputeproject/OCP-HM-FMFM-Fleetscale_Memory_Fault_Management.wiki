@@ -1,0 +1,69 @@
+==Welcome to the OCP Fleetscale Memory Fault Management (FMFM) WIKI==
+
+Fleetscale Memory Fault Management is a Worksteam within the Hardware Management Project.
+
+[https://www.opencompute.org/wiki/Hardware_Management Hardware Management Project]
+
+==Leadership==
+
+* [mailto:shen.zhou@intel.com Shen Zhou]
+* [mailto:acwalton@google.com Drew Walton]
+* [mailto:yogesh.varmau@intel.com Yogesh Varma]
+
+==Scope==
+
+The FMFM is a workstream about standardization of Fleetscale Memory Fault Management
+
+*Proposed topics:
+<ol>
+ <li>Standardize vendor agnostic architecture for memory error handling</li>
+ <ol style="list-style-type: lower-alpha; padding-bottom: 0;">
+  <li style="margin-left:2em">Modularization of inputs from different hardware vendors</li>
+  <li style="margin-left:2em; padding-bottom: 0;">APIs and connections between different modules from different vendors.</li>
+  <li style="margin-left:2em; padding-bottom: 0;">Define the output of each module (failure cause, health information, RAS actions, etc.)</li>
+ </ol>
+ </li>
+ <li>Standardize memory error telemetry</li>
+  <ol style="list-style-type: lower-alpha; padding-bottom: 0;">
+  <li style="margin-left:2em">Format content for better fleet scale RAS management</li>
+  <li style="margin-left:2em; padding-bottom: 0;">Troubleshooting, FRU replacement policies, etc.</li>
+ </ol>
+ </li>
+ <li>Coordinate with the broader OCP group to make sure there is a path for this general architecture</li>
+</ol>
+
+==Get Involved==
+
+===Subproject Meets Biweekly on Tuesday from 7:10-8 am PST ===
+
+* [https://ocp-all.groups.io/g/OCP-HWMgt-FMFM/calendar Link to the FMFM Calendar]
+* [https://global.gotomeeting.com/join/454746381 Link to the Meeting] 
+* You can also dial in using your phone : United States: +1 (646) 749-3112 Access Code: 454-746-381
+
+===Mailing List ===
+
+Participate in the discussion:
+
+* FMFM on OCP Groups.io: [https://ocp-all.groups.io/g/OCP-HWMgt-FMFM FMFM Group Link]
+* [mailto:OCP-HWMgt-FMFM+subscribe@OCP-All.groups.io Subscribe to mailing list]
+* [mailto:OCP-HWMgt-FMFM@OCP-All.groups.io Post to mailing list]
+
+===Documents===
+
+* [https://docs.google.com/document/d/1xmDmlXKMluo4WzuhGYWwChA8rdvjli96Ev2HO7tABM8/edit#heading=h.s2v3a52onncc Link to Fleetscale Memory Fault Management (FMFM) Workstream Proposal on Google Drive]
+* [https://docs.google.com/document/d/1LtEmytHLozJ8sBAdshO5KYtQgE-PwB6os4NLVrmXETM/edit?usp=sharing Link to Fleetscale Memory Fault Management (FMFM) Framework Requirements Google Drive]
+
+===Fleetscale Memory Fault Management Events===
+
+* [https://www.youtube.com/watch?v=IzsxR2O3ioU Jan 30, 2024]
+* [https://www.youtube.com/watch?v=sk3rIiS_o5U Jan 16, 2024]
+* [https://www.youtube.com/watch?v=GNeNMnr87Qg Jan 2, 2024]
+* [https://www.youtube.com/watch?v=vm4c8FhY6N8 Dec 5, 2023]
+* [https://www.youtube.com/watch?v=Z1Pwi5TpwRA Nov 21, 2023]
+* [https://www.youtube.com/watch?v=hr1pq6WfrcA Nov 7, 2023]
+* [https://www.youtube.com/watch?v=BV_WZxRmGUw Oct 24, 2023]
+* [https://www.youtube.com/watch?v=XtLSclRThIM Oct 10, 2023]
+* [https://www.youtube.com/watch?v=5aQh4Ke__b8 Sep 26, 2023]
+* [https://www.youtube.com/watch?v=1K0MtdNSd_Q Sep 12, 2023]
+* [https://www.youtube.com/watch?v=-DfMNSUB6e4 Aug 29, 2023]
+
