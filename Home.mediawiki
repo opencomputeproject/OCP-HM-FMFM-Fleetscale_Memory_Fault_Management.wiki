@@ -50,11 +50,20 @@ Participate in the discussion:
 
 ===Documents===
 
-* [https://docs.google.com/document/d/1xmDmlXKMluo4WzuhGYWwChA8rdvjli96Ev2HO7tABM8/edit#heading=h.s2v3a52onncc Link to Fleetscale Memory Fault Management (FMFM) Workstream Proposal on Google Drive]
-* [https://docs.google.com/document/d/1LtEmytHLozJ8sBAdshO5KYtQgE-PwB6os4NLVrmXETM/edit?usp=sharing Link to Fleetscale Memory Fault Management (FMFM) Framework Requirements Google Drive]
+* [https://docs.google.com/document/d/1xmDmlXKMluo4WzuhGYWwChA8rdvjli96Ev2HO7tABM8/edit#heading=h.s2v3a52onncc Link to Fleetscale Memory Fault Management (FMFM) Workstream Proposal]
+* [https://docs.google.com/document/d/1LtEmytHLozJ8sBAdshO5KYtQgE-PwB6os4NLVrmXETM/edit?usp=sharing Link to Fleetscale Memory Fault Management (FMFM) Framework Requirements]
 
-===Fleetscale Memory Fault Management Events===
+===Past Presentation Recordings===
+* [https://www.youtube.com/watch?v=ZeqgPE9IC_o&list=PLAG-eekRQBShiPHyTkmsO_VbkHtmsmnba&index=3 Link to FMFM Talk at 2023 OCP Global Summit]
 
+===FMFM Weekly Call Recordings===
+
+* [https://www.youtube.com/watch?v=otOS3iJZBQg May 07, 2024]
+* [https://www.youtube.com/watch?v=SQw1UNmVu-A Apr 23, 2024]
+* [https://www.youtube.com/watch?v=pSO5I1uWC9A Apr 09, 2024]
+* [https://www.youtube.com/watch?v=D71VSdtm7Sg Mar 26, 2024]
+* [https://www.youtube.com/watch?v=_HC81xZJpQ0 Mar 12, 2024]
+* [https://www.youtube.com/watch?v=vziNL9RSrOQ Feb 27, 2024]
 * [https://www.youtube.com/watch?v=tr8AXCgMF-8 Feb 13, 2024]
 * [https://www.youtube.com/watch?v=IzsxR2O3ioU Jan 30, 2024]
 * [https://www.youtube.com/watch?v=sk3rIiS_o5U Jan 16, 2024]
@@ -67,4 +76,3 @@ Participate in the discussion:
 * [https://www.youtube.com/watch?v=5aQh4Ke__b8 Sep 26, 2023]
 * [https://www.youtube.com/watch?v=1K0MtdNSd_Q Sep 12, 2023]
 * [https://www.youtube.com/watch?v=-DfMNSUB6e4 Aug 29, 2023]
-
