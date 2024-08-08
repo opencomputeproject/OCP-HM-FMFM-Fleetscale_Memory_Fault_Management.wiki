@@ -6,9 +6,9 @@ Fleetscale Memory Fault Management is a Worksteam within the Hardware Management
 
 ==Leadership==
 
-* [mailto:shen.zhou@intel.com Shen Zhou]
-* [mailto:acwalton@google.com Drew Walton]
-* [mailto:yogesh.varmau@intel.com Yogesh Varma]
+* [mailto:shen.zhou@intel.com Shen Zhou (Intel)]
+* [mailto:drewwalton@microsoft.com Drew Walton (Microsoft) ]
+* [mailto:yogesh.varmau@intel.com Yogesh Varma (Intel)]
 
 ==Scope==
 
@@ -34,7 +34,7 @@ The FMFM is a workstream about standardization of Fleetscale Memory Fault Manage
 
 ==Get Involved==
 
-===Subproject Meets Biweekly on Tuesday from 7:10-8 am PST ===
+===Subproject Meets Biweekly on Tuesday from 7:00-8:00 am PST ===
 
 * [https://ocp-all.groups.io/g/OCP-HWMgt-FMFM/calendar Link to the FMFM Calendar]
 * [https://global.gotomeeting.com/join/454746381 Link to the Meeting] 
@@ -57,7 +57,7 @@ Participate in the discussion:
 * [https://www.youtube.com/watch?v=ZeqgPE9IC_o&list=PLAG-eekRQBShiPHyTkmsO_VbkHtmsmnba&index=3 Link to FMFM Talk at 2023 OCP Global Summit]
 
 ===FMFM Weekly Call Recordings===
-
+* [https://www.youtube.com/watch?v=uZ1yJBMu4tU Jul 30, 2024]
 * [https://www.youtube.com/watch?v=B5mrVIVD29I Jul 16, 2024]
 * [https://www.youtube.com/watch?v=x5MDQ3ifCEA Jun 18, 2024]
 * [https://www.youtube.com/watch?v=HENCfonFnIg Jun 04, 2024]
